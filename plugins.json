@@ -1,0 +1,4 @@
+[
+  { "repo": "SkulledRabbit/ClothingDamage", "needs": "Penumbra", "command": "/clothingdamage" },
+  { "repo": "SkulledRabbit/OwnedLoot", "needs": "LazyLoot", "command": "/ownedloot" }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "Author": "SkulledRabbit",
+    "Name": "Clothing Damage",
+    "InternalName": "ClothingDamage",
+    "AssemblyVersion": "0.5.0.0",
+    "Punchline": "Your clothes tear as you take damage, showing your own modded body underneath.",
+    "Description": "Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "appearance",
+      "gear",
+      "penumbra"
+    ],
+    "RepoUrl": "https://github.com/SkulledRabbit/ClothingDamage",
+    "Changelog": "- Renamed from Gear Ripper to Clothing Damage. Settings from the old version are carried over.\n- Two game clients on one PC no longer delete each other's torn models.\n- Rips now wait until a change of clothes has finished loading, so an old outfit's model can't end up on the new one.\n- A piece that couldn't be torn is tried again after any change of clothes.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798483597,
+    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.5.0.0/ClothingDamage.zip",
+    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.5.0.0/ClothingDamage.zip",
+    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.5.0.0/ClothingDamage.zip"
+  },
+  {
+    "Author": "SkulledRabbit",
+    "Name": "Owned Loot",
+    "InternalName": "OwnedLoot",
+    "AssemblyVersion": "1.2.0.0",
+    "Punchline": "Makes LazyLoot skip gear you already own.",
+    "Description": "Scans your armoire, glamour dresser, bags, armoury chest, saddlebags and retainers, and keeps matching skip rules in LazyLoot's item list.\n\nUse /ownedloot to open the window.",
+    "RepoUrl": "https://github.com/SkulledRabbit/OwnedLoot",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "loot",
+      "armoire",
+      "glamour"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798483937,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/SkulledRabbit/OwnedLoot/main/dist/OwnedLoot.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/SkulledRabbit/OwnedLoot/main/dist/OwnedLoot.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/SkulledRabbit/OwnedLoot/main/dist/OwnedLoot.zip"
+  }
+]

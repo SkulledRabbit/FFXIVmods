@@ -1,0 +1,44 @@
+name: Combine plugin lists
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: combine
+
+jobs:
+  combine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Collect the plugins
+        id: collect
+        continue-on-error: true
+        run: python3 .github/combine.py
+
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add repo.json README.md
+          git diff --cached --quiet || { git commit -m "Update plugin list"; git push; }
+
+      # GitHub switches scheduled workflows off after 60 days without changes to the repository.
+      - name: Keep the schedule running
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/combine.yml/enable"
+
+      - name: Report plugins that couldn't be read
+        if: steps.collect.outcome == 'failure'
+        run: exit 1
