@@ -1,4 +1,5 @@
 [
   { "repo": "SkulledRabbit/ClothingDamage", "needs": "Penumbra", "command": "/clothingdamage" },
-  { "repo": "SkulledRabbit/OwnedLoot", "needs": "LazyLoot", "command": "/ownedloot" }
+  { "repo": "SkulledRabbit/OwnedLoot", "needs": "LazyLoot", "command": "/ownedloot" },
+  { "repo": "SkulledRabbit/VFXOpacity", "command": "/vfxopacity" }
 ]
