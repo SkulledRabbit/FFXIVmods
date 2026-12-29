@@ -3,7 +3,7 @@
     "Author": "SkulledRabbit",
     "Name": "Clothing Damage",
     "InternalName": "ClothingDamage",
-    "AssemblyVersion": "0.8.0.0",
+    "AssemblyVersion": "0.8.1.0",
     "Punchline": "Your clothes tear as you take damage, showing your own modded body underneath.",
     "Description": "Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.",
     "ApplicableVersion": "any",
@@ -14,13 +14,13 @@
       "penumbra"
     ],
     "RepoUrl": "https://github.com/SkulledRabbit/ClothingDamage",
-    "Changelog": "- Torn gloves show the sleeves of your top inside them, and torn boots show your trouser legs, with the rips those have. Skin only shows where both are torn. Sleeves no longer appear out of nowhere once the gloves are destroyed.\n- Moodles messages can follow all gear, one particular piece, or the most torn piece. Each of those can show its own status at the same time.\n- New `{piece}` placeholder for Moodles messages.\n- One default for everyone. Add a role, such as tanks, or a single job to give it its own settings. Role settings you had changed are carried over.\n- \"Total health lost\" can now go up to 300% of your maximum health for each rip.\n- New **Jitter** setting: makes the health needed for each rip random.\n- New **Remove loose cloth** option, on by default: cloth cut free on every side falls off. Sleeves and trouser legs that were cut through stay.\n- Skin, breasts above all, no longer pushes through cloth that isn't torn. It now moves with the clothes covering it, whatever the bust size, body scaling or movement.\n- Torn gloves, boots and other gear made for another race or gender now show your installed body, converted to fit, instead of a plain one that didn't line up.\n- No more gap in the arm or leg where long gloves or boots bring their own skin.\n- The Status tab shows how many rips are pending and what they're waiting for. Rips from the buttons and commands no longer wait for the pause between shared updates.\n- Skin that springs back inside a hole no longer hangs in front of the cloth below it.",
+    "Changelog": "- \"When I enter a sanctuary\" is now two settings: one for towns and one for outposts in the field. If it was on, both are on.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798571696,
-    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.0.0/ClothingDamage.zip",
-    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.0.0/ClothingDamage.zip",
-    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.0.0/ClothingDamage.zip"
+    "LastUpdate": 1798574056,
+    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.1.0/ClothingDamage.zip",
+    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.1.0/ClothingDamage.zip",
+    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.1.0/ClothingDamage.zip"
   },
   {
     "Author": "SkulledRabbit",
