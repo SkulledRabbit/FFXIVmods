@@ -3,7 +3,7 @@
     "Author": "SkulledRabbit",
     "Name": "Clothing Damage",
     "InternalName": "ClothingDamage",
-    "AssemblyVersion": "0.8.1.0",
+    "AssemblyVersion": "0.8.2.0",
     "Punchline": "Your clothes tear as you take damage, showing your own modded body underneath.",
     "Description": "Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.",
     "ApplicableVersion": "any",
@@ -14,13 +14,13 @@
       "penumbra"
     ],
     "RepoUrl": "https://github.com/SkulledRabbit/ClothingDamage",
-    "Changelog": "- \"When I enter a sanctuary\" is now two settings: one for towns and one for outposts in the field. If it was on, both are on.",
+    "Changelog": "- Fixed: on outfits with a lining or several layers, an inner layer came through the outer one in blocky patches around rips.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798574056,
-    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.1.0/ClothingDamage.zip",
-    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.1.0/ClothingDamage.zip",
-    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.1.0/ClothingDamage.zip"
+    "LastUpdate": 1798580673,
+    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.2.0/ClothingDamage.zip",
+    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.2.0/ClothingDamage.zip",
+    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.8.2.0/ClothingDamage.zip"
   },
   {
     "Author": "SkulledRabbit",

@@ -29,7 +29,7 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud.
 
 Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.
 
-[Project page and guide](https://github.com/SkulledRabbit/ClothingDamage#readme) · Needs Penumbra · Command: `/clothingdamage` · Version 0.8.1.0
+[Project page and guide](https://github.com/SkulledRabbit/ClothingDamage#readme) · Needs Penumbra · Command: `/clothingdamage` · Version 0.8.2.0
 
 ### [Owned Loot](https://github.com/SkulledRabbit/OwnedLoot)
 
