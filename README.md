@@ -41,6 +41,14 @@ Use /ownedloot to open the window.
 
 [Project page and guide](https://github.com/SkulledRabbit/OwnedLoot#readme) · Needs LazyLoot · Command: `/ownedloot` · Version 1.2.0.0
 
+### [VFX Opacity](https://github.com/SkulledRabbit/VFXOpacity)
+
+**Fades battle effects instead of turning them off.**
+
+Separate opacity sliders for your own battle effects, your party's and everyone else's. Enemy effects, target markers, tethers and ground telegraphs are left alone.
+
+[Project page and guide](https://github.com/SkulledRabbit/VFXOpacity#readme) · Command: `/vfxopacity` · Version 0.1.0.0
+
 <!-- /plugins -->
 
 ## Good to know

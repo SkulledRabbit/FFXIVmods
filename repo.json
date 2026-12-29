@@ -44,5 +44,29 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/SkulledRabbit/OwnedLoot/main/dist/OwnedLoot.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/SkulledRabbit/OwnedLoot/main/dist/OwnedLoot.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/SkulledRabbit/OwnedLoot/main/dist/OwnedLoot.zip"
+  },
+  {
+    "Author": "SkulledRabbit",
+    "Name": "VFX Opacity",
+    "InternalName": "VfxOpacity",
+    "AssemblyVersion": "0.1.0.0",
+    "Punchline": "Fades battle effects instead of turning them off.",
+    "Description": "Separate opacity sliders for your own battle effects, your party's and everyone else's. Enemy effects, target markers, tethers and ground telegraphs are left alone.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "vfx",
+      "effects",
+      "opacity",
+      "clarity"
+    ],
+    "RepoUrl": "https://github.com/SkulledRabbit/VFXOpacity",
+    "Changelog": "- First release: separate opacity sliders for your own battle effects, your party's and other players'.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798525082,
+    "DownloadLinkInstall": "https://github.com/SkulledRabbit/VFXOpacity/releases/download/v0.1.0.0/VfxOpacity.zip",
+    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/VFXOpacity/releases/download/v0.1.0.0/VfxOpacity.zip",
+    "DownloadLinkTesting": "https://github.com/SkulledRabbit/VFXOpacity/releases/download/v0.1.0.0/VfxOpacity.zip"
   }
 ]
