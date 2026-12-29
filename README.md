@@ -31,6 +31,14 @@ Adds random holes, slashes and claw marks to your character's gear as you lose h
 
 [Project page and guide](https://github.com/SkulledRabbit/ClothingDamage#readme) · Needs Penumbra · Command: `/clothingdamage` · Version 0.8.2.0
 
+### [Tail Tailor](https://github.com/SkulledRabbit/TailTailor)
+
+**Cuts a neat hole for your tail into whatever you wear.**
+
+Makes a hole for your tail in tops and bottoms when you change gear, with a hem, piping, metal ring, stitches, studs or a ribbon bow around it. Fits itself to your tail, and size, position, shape and border can all be changed, also for single pieces. Needs Penumbra. Works together with Clothing Damage. Players paired with you in Lightless Sync or Sundouleia can see it too.
+
+[Project page and guide](https://github.com/SkulledRabbit/TailTailor#readme) · Needs Penumbra · Command: `/tailtailor` · Version 1.4.4.0
+
 ### [Owned Loot](https://github.com/SkulledRabbit/OwnedLoot)
 
 **Makes LazyLoot skip gear you already own.**
