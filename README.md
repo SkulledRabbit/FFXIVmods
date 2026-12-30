@@ -27,9 +27,9 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud.
 
 **Your clothes tear as you take damage, showing your own modded body underneath.**
 
-Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.
+Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Draw your own tears, or sew them up in a small game that makes your gear stronger. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.
 
-[Project page and guide](https://github.com/SkulledRabbit/ClothingDamage#readme) · Needs Penumbra · Command: `/clothingdamage` · Version 0.8.2.0
+[Project page and guide](https://github.com/SkulledRabbit/ClothingDamage#readme) · Needs Penumbra · Command: `/clothingdamage` · Version 0.9.2.0
 
 ### [Tail Tailor](https://github.com/SkulledRabbit/TailTailor)
 
