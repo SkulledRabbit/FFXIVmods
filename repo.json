@@ -3,7 +3,7 @@
     "Author": "SkulledRabbit",
     "Name": "Clothing Damage",
     "InternalName": "ClothingDamage",
-    "AssemblyVersion": "0.9.4.0",
+    "AssemblyVersion": "0.11.6.0",
     "Punchline": "Your clothes tear as you take damage, showing your own modded body underneath.",
     "Description": "Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Draw your own tears, or sew them up in a small game that makes your gear stronger. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.",
     "ApplicableVersion": "any",
@@ -14,13 +14,13 @@
       "penumbra"
     ],
     "RepoUrl": "https://github.com/SkulledRabbit/ClothingDamage",
-    "Changelog": "- Fixed: on outfits that include a body of their own, strips of it could disappear after any rip where two models meet, such as at the waist and legs.\n- Fixed: nail shapes and other options switched off in Penumbra could turn up on torn gear.\n- Fixed: outfits built on the same body mod as yours keep the body they bring. Before, parts of it were swapped for yours, which left steps and holes if the two were shaped a little differently.\n- Fixed: outfits that bring skin with a material of their own had that skin torn like cloth.\n- The picture of your gear leaves out the parts of arms and legs that the game hides.\n- The report lists which materials count as cloth and which as skin.",
+    "Changelog": "- **Layers.** Choose what shows when a piece is destroyed, for example boots, then socks, then small clothes. Every layer has its own item, dyes and mods, and can be ripped as well. The last one stays on, and it doesn't have to be small clothes. Holes in a piece already show the layer beneath it. Remaking brings them back one at a time, from the bottom up. Needs Glamourer.\n- **Server info bar.** Turn on **Show my gear in the server info bar** for an entry with the condition of all your gear together, or of the most torn piece. Click it to open the window.\n- Point at the entry for a small figure and the condition of every piece. You choose what the entry and the colours follow: how much clothing is left, item durability, or whichever is lower.\n- **Figure on screen.** The figure can also appear on screen by itself when all of your gear, or any single piece, gets below a percentage you set. Place and resize it, then turn on **Click through**.\n- **Repair rips above 100% durability.** Items you repaired yourself can be at up to 199%, and the game won't repair them again until they're below 100%. If only repairing the item fixes your gear, a button next to the game's repair window now repairs the rips of such pieces.\n- **Remake destroyed gear.** A destroyed piece can no longer be sewn rip by rip. Lay out its parts on the table, then sew them like on a sewing machine: the needle stays in place, and you turn the cloth beneath it with the mouse or with Space, A and D. Seams that don't hold come back as rips. It uses 3 threads if you need thread, and you can change that or turn the game off. At first it only works in towns and outposts. You choose where and when it's possible, how hard it is, and whether a poor result can fail.\n- **Torn gear stays torn** when you log out or close the game, for each character. Turn on **When I log out or close the game** if you'd rather start fresh.\n- **When I repair the item** also works for torn gear you're not wearing, such as the set of another job, as long as it's in your armoury chest or inventory.\n- **New settings.** They now have one tab with groups, explanations and a search.\n- **Fewer rips for smaller gear.** Turn it on in **When gear rips**, and the number of rips that destroys a piece depends on how much the piece covers. A robe takes all of them, a few straps only a handful.\n- **Rips to destroy a piece** goes up to 100, and gear lasts closer to the number you set when that number is high.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798699682,
-    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.9.4.0/ClothingDamage.zip",
-    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.9.4.0/ClothingDamage.zip",
-    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.9.4.0/ClothingDamage.zip"
+    "LastUpdate": 1798773989,
+    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.6.0/ClothingDamage.zip",
+    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.6.0/ClothingDamage.zip",
+    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.6.0/ClothingDamage.zip"
   },
   {
     "Author": "SkulledRabbit",
