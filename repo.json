@@ -3,7 +3,7 @@
     "Author": "SkulledRabbit",
     "Name": "Clothing Damage",
     "InternalName": "ClothingDamage",
-    "AssemblyVersion": "0.11.7.0",
+    "AssemblyVersion": "0.11.11.0",
     "Punchline": "Your clothes tear as you take damage, showing your own modded body underneath.",
     "Description": "Adds random holes, slashes and claw marks to your character's gear as you lose health or durability, showing whichever body you have installed underneath, until the gear is destroyed. Torn gloves and boots show the sleeves and trousers inside them. Draw your own tears, or sew them up in a small game that makes your gear stronger. Can be set for everyone, for roles and for single jobs. Needs Penumbra. Players paired with you in Lightless Sync or Sundouleia can see it too.",
     "ApplicableVersion": "any",
@@ -14,13 +14,13 @@
       "penumbra"
     ],
     "RepoUrl": "https://github.com/SkulledRabbit/ClothingDamage",
-    "Changelog": "- **Seconds between updates** for sync plugins is now 30 at first, and can be set from 10 to 180. If you still had the old 3 seconds, it changes to 30. Turn sharing off to see rips right away.",
+    "Changelog": "- **Open the window from the figure on screen.** Hold Ctrl and the mouse turns into a needle and thread. Click a piece to see it in the **Sewing** tab with its first rip chosen, or to open the **Status** tab if sewing is off. Works even with **Click through** on. Choose the keys and the mouse button in **Settings**, **On screen**, or turn it off.\n- **Gear is destroyed by** is a new setting in **How it rips**. With **Number of rips**, the new default, every rip counts the same, and the percentage of a piece counts down to 0%. **Cloth torn away** is how it was before: the percentage is the share of cloth left, and **Destroyed when** sets when the piece is gone.\n- Fixed: on outfits that show some skin of their own, such as at the neckline, a fuller body could come through the cloth around it after any rip.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798788571,
-    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.7.0/ClothingDamage.zip",
-    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.7.0/ClothingDamage.zip",
-    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.7.0/ClothingDamage.zip"
+    "LastUpdate": 1798792895,
+    "DownloadLinkInstall": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.11.0/ClothingDamage.zip",
+    "DownloadLinkUpdate": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.11.0/ClothingDamage.zip",
+    "DownloadLinkTesting": "https://github.com/SkulledRabbit/ClothingDamage/releases/download/v0.11.11.0/ClothingDamage.zip"
   },
   {
     "Author": "SkulledRabbit",
